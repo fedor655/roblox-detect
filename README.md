@@ -1,6 +1,6 @@
 # 🎮 Roblox Character Detector & Aim Assistant (Vibe Coded)
 
-> **Disclaimer:** Total vibe coding project. It works kinda poorly, but occasionally shows some actual results! 🚀
+> **Disclaimer:** Total vibe coding project. It works poorly and may contain errors, but occasionally shows some actual results! 🚀
 
 Real-time Roblox character detection and automated aim/triggerbot assistant powered by YOLO (YOLO26 models), Windows Graphics Capture (WGC), and PyWin32.
 
